@@ -14,7 +14,7 @@ graph TD
   ayr[ayırım]
   fsl[fasıl]
   
-  K --> gir1 & ktp & gir2 & ksm
+  K --> gir1 & ktp & gir2 & ksm & blm
   gir1 --> ktp
   gir2 --> ksm
   ktp --> ksm
