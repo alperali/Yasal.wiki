@@ -25,4 +25,4 @@ graph TD
 
 \* : Büyük Türkçe Sözlük'te `ayırım` diye bir sözcük yoktur. Ancak 6098, 6100, 6102 gibi kanunlarda "fasıl" yerine kullanıldığı görülmüştür. Bu nedenle belge yapısındadır.
 
-\** : Bunlar alt başlıklardır. Bölüm ile Madde arasında bazı metinlerde görülmüştür. Büyük kanunlarda 6-7 aşamaya kadar uzanmaktadır.
+\** : Bunlar alt başlıklardır. Bölüm ile Madde arasında bazı metinlerde görülmüştür. Büyük metinlerde 6-7 aşamaya kadar uzanmaktadır.
